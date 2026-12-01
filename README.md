@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="../docs/hero.png" alt="Omni Professional — AI chat with GPT-5, DeepSeek, Gemini, Claude, Grok & Llama" width="720">
+<img src="docs/hero.png" alt="Omni Professional — AI chat with GPT-5, DeepSeek, Gemini, Claude, Grok & Llama" width="720">
 
 # ∞ Omni Professional
 **A native SwiftUI AI chat app for iPhone, iPad, Mac, Apple Watch & Vision Pro — GPT-5, Claude 4, Gemini 2.5 Pro, Grok 4, DeepSeek & Llama in one clean interface**
